@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>SecureChat Ops</title></head>
+<body>
+    <h1>SecureChat Ops: Cyber AI Assistant</h1>
+    <div id="chat"></div>
+    <input type="text" id="message" placeholder="Ask about alerts, threats...">
+    <button onclick="sendMessage()">Send</button>
+    <script>
+        async function sendMessage() {
+            const msg = document.getElementById('message').value;
+            const div = document.getElementById('chat');
+            div.innerHTML += `<p><strong>You:</strong> ${msg}</p>`;
+            const token = '{{ session.token }}';  // Pass from Flask session
+            const res = await fetch('/chat', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json', 'Authorization': `Bearer ${token}`},
+                body: JSON.stringify({message: msg})
+            });
+            const data = await res.json();
+            div.innerHTML += `<p><strong>AI:</strong> ${data.response}</p>`;
+            document.getElementById('message').value = '';
+        }
+    </script>
+</body>
+</html>

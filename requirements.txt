@@ -1,0 +1,6 @@
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+PyJWT==2.8.0
+requests==2.32.3
+ollama==0.3.3  # pip install ollama (free client for local Ollama)
+Werkzeug==3.0.3  # For secure sessions
