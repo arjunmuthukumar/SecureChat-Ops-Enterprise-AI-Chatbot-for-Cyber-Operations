@@ -11,9 +11,9 @@ SecureChat Ops provides a virtual assistant for security teams to enhance situat
 
 Security Principles
 
-Token-based authentication for all API requests
-No persistent storage of user inputs or model outputs unless explicitly logged for compliance
-Encryption at rest and in transit for all sensitive data
-Role-based access control to enforce user privileges
-Continuous auditing and monitoring for traceability
-Secure coding practices and validation of external inputs
+Token-based authentication for all API requests,
+No persistent storage of user inputs or model outputs unless explicitly logged for compliance,
+Encryption at rest and in transit for all sensitive data,
+Role-based access control to enforce user privileges,
+Continuous auditing and monitoring for traceability,
+Secure coding practices and validation of external inputs.
